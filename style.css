@@ -71,6 +71,39 @@ h1 span, h2 span {
     border-radius: 15px
 }
 
+.cta {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.cv-btn {
+    background: var(--primary);
+    color: var(--dark);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cv-btn:hover {
+    background: var(--secondary);
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    border-radius: 50%;
+    transition: 0.3s;
+}
 
 .tools {
     background: var(--primary);
